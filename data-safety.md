@@ -11,6 +11,12 @@
 - **Rewarded ads now also appear in the minigames** (paws back, next levels early), besides the shop. The data types and the AdMob sharing rows do not change.
 - **Gameplay statistics and crash reports ship with 0.5.103 (119)** (Google Analytics for Firebase, Firebase Crashlytics). Checked in Play Console on 2026-10-26: the "Analytics release" answers below are entered and approved. They wait under Publishing overview → Changes ready to publish, together with the 119 production release. One difference from the State C table was fixed on 2026-10-26: Purchase history listed App functionality and Fraud prevention but not Analytics, although `pc_purchase` sends purchase steps to Firebase. Analytics was added and sent for review the same day, together with the store listing refresh; publish it with 119.
 - **Target audience:** 13 and over; not a Families app (owner decision, 2026-10-23).
+- **Window weather (added to the policy 2026-11-30; ships with the first build that shows real weather).** While the app is open and online, it asks MET Norway (`api.met.no`) for the forecast of the main city of the phone's time zone, at most once every three hours. MET Norway receives:
+  - the city's coordinates, which are the same for everyone in a time zone;
+  - the app name, version and package in the User-Agent;
+  - the IP address.
+
+  It keeps the IP address and the coordinates in its logs for up to 90 days. No identifiers, account or game data are sent, and the app requests no location permission. The form needs no new data type: **Approximate location** is already declared Required and Shared. If the time zone's city counts as approximate location, add **App functionality** to its purposes with that release. Decide before submitting it.
 
 ## Overall form answers
 
