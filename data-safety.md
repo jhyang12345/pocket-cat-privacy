@@ -16,7 +16,7 @@
   - the app name, version and package in the User-Agent;
   - the IP address.
 
-  It keeps the IP address and the coordinates in its logs for up to 90 days. No identifiers, account or game data are sent, and the app requests no location permission. The form needs no new data type: **Approximate location** is already declared Required and Shared. If the time zone's city counts as approximate location, add **App functionality** to its purposes with that release. Decide before submitting it.
+  It keeps the IP address and the coordinates in its logs for up to 90 days. No identifiers, account or game data are sent, and the app requests no location permission. Players can turn it off in Settings → Real weather (on by default), which also deletes the kept forecast. The form needs no new data type: **Approximate location** is already declared Required and Shared. If the time zone's city counts as approximate location, add **App functionality** to its purposes with that release. Decide before submitting it.
 
 ## Overall form answers
 

@@ -19,7 +19,7 @@ Pocket Cat is a game about caring for one cat. You can play as a guest on your d
 - Optional gem purchases use Google Play on Android and the App Store on iPhone, with RevenueCat.
 - Ads are **optional rewarded videos** requested through Google AdMob; on Android they may also come from Meta Audience Network. They appear in the shop for a few gems, and in the minigames to get paws back or open the next levels early. You choose to watch them; nothing in the game requires it, and there are no banners or ads that interrupt play.
 - Pocket Cat does not sell your data.
-- The garden outside the window shows the real weather of the main city in your phone's time zone. To get it, the app asks MET Norway, Norway's public weather service, for that city's forecast, so MET Norway sees your IP address. Pocket Cat does not use your location. See [Weather outside the window](#weather-outside-the-window).
+- The garden outside the window shows the real weather of the main city in your phone's time zone. To get it, the app asks MET Norway, Norway's public weather service, for that city's forecast, so MET Norway sees your IP address. Pocket Cat does not use your location. You can turn this off in **Settings → Real weather**. See [Weather outside the window](#weather-outside-the-window).
 - Sign-in is optional: Google on Android, and Sign in with Apple or Google on iPhone. Signed-in game saves are stored in Google's Cloud Firestore in Seoul. Photos and device settings stay on your device. See [Sign-in and cloud saves](#sign-in-and-cloud-saves).
 - Uninstalling the app does not delete your cloud account. You can delete it in the app, or [request account and data deletion](delete-account/) without the app.
 
@@ -67,7 +67,7 @@ While the app is open and online, the app asks the Norwegian Meteorological Inst
 
 As with any internet connection, MET Norway also receives your IP address. It carries no account, game save, advertising ID or identifier for your installation. MET Norway's server logs keep the IP address and the coordinates of each request in its data centre in Oslo. Its [privacy statement](https://www.met.no/en/about-us/privacy) says it uses such logs to prevent misuse, troubleshoot and prepare anonymous statistics, and keeps IP addresses for up to 90 days. MET Norway is a Norwegian public body and handles this data under the GDPR.
 
-The latest forecast is kept on your phone, so the window keeps working offline. It is not part of your cloud save. If no forecast is available, the window shows the game's own weather. There is no separate switch for these requests; without an internet connection, the app makes none.
+The latest forecast is kept on your phone, so the window keeps working offline. It is not part of your cloud save. If no forecast is available, the window shows the game's own weather. Real weather is on by default, and you can turn it off in **Settings → Real weather**. The app then stops asking MET Norway, cancels a request under way and deletes the forecast it kept, and the window shows the game's own weather. Without an internet connection, the app makes no requests either.
 
 Weather data: MET Norway, under the Norwegian Licence for Open Government Data (NLOD) 2.0 and Creative Commons Attribution 4.0.
 
@@ -158,6 +158,7 @@ Pocket Cat shares data only with the companies and organisations named in this p
 
 - Turn gameplay statistics and crash reports off in **Settings → Share usage and crash data**.
 - Change ad consent in **Settings → Privacy options** where it applies, and reset or delete your advertising ID in Android settings.
+- Turn the real weather outside the window off in **Settings → Real weather**.
 - See your account and its last cloud save in **Settings → Account & cloud save**, sign out there, or delete the cloud account.
 - Ask us to access, correct or delete data we hold or can request from our providers: your account and cloud save, RevenueCat purchase records, or gameplay statistics (include your install date). Email [jhyang123494@gmail.com](mailto:jhyang123494@gmail.com) or use the [deletion page](delete-account/). We may ask for information needed to verify ownership and will reply with the result, including anything that cannot be removed and why.
 - To remove the data on your device, clear Pocket Cat's app data or uninstall it on Android, or delete the app on iPhone. Photos you saved to your gallery or Photos library stay there until you remove them.
@@ -179,7 +180,7 @@ It also queues your purchase records at RevenueCat for deletion, and we complete
 - **Deletion requests:** the user identifier and request time, kept until the RevenueCat records are deleted (within 30 days).
 - **Store payment records:** Google Play and App Store records follow Google's and Apple's own retention policies.
 - **Ad data:** data held by Google or Meta is governed by their own retention and controls.
-- **Weather requests:** MET Norway keeps IP addresses in its logs for up to 90 days, according to its privacy statement. The forecast on your phone stays until you delete the app's data or the app.
+- **Weather requests:** MET Norway keeps IP addresses in its logs for up to 90 days, according to its privacy statement. The forecast on your phone stays until you turn Real weather off or delete the app's data or the app.
 - **Support emails:** used to verify and handle your request, and kept for one year after it is handled.
 
 Deleting Pocket Cat data does not delete your Google or Apple account, cancel a payment or issue a refund. Do not send passwords, payment-card details or purchase tokens.
