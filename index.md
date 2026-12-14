@@ -1,6 +1,6 @@
 # Pocket Cat privacy policy
 
-**Effective date:** 2026-11-30 (Android from the first updates with gameplay statistics and with Meta Audience Network, and from 0.5.104 for sign-in and the questions after adoption; iPhone from the first version built on the shared game; the real weather outside the window from the first version that shows it)
+**Effective date:** 2026-12-14 (Android from the first updates with gameplay statistics and with Meta Audience Network, and from 0.5.104 for sign-in and the questions after adoption; iPhone from the first version built on the shared game; the real weather outside the window from the first version that shows it; the shop prices from the web from the first version that reads them)
 
 **Apps:** Pocket Cat for Android (package `com.pocketcat.galchi`) and Pocket Cat for iPhone (bundle ID `com.pocketcat.app`)
 
@@ -20,6 +20,7 @@ Pocket Cat is a game about caring for one cat. You can play as a guest on your d
 - Ads are **optional rewarded videos** requested through Google AdMob; on Android they may also come from Meta Audience Network. They appear in the shop for a few gems, and in the minigames to get paws back or open the next levels early. You choose to watch them; nothing in the game requires it, and there are no banners or ads that interrupt play.
 - Pocket Cat does not sell your data.
 - The garden outside the window shows the real weather of the main city in your phone's time zone. To get it, the app asks MET Norway, Norway's public weather service, for that city's forecast, so MET Norway sees your IP address. Pocket Cat does not use your location. You can turn this off in **Settings → Real weather**. See [Weather outside the window](#weather-outside-the-window).
+- To keep the shop's prices up to date, the app downloads a small file from Pocket Cat's own website on Google's Firebase Hosting. The request carries no identifier and nothing about your game. See [Shop prices from the web](#shop-prices-from-the-web).
 - Sign-in is optional: Google on Android, and Sign in with Apple or Google on iPhone. Signed-in game saves are stored in Google's Cloud Firestore in Seoul. Photos and device settings stay on your device. See [Sign-in and cloud saves](#sign-in-and-cloud-saves).
 - Uninstalling the app does not delete your cloud account. You can delete it in the app, or [request account and data deletion](delete-account/) without the app.
 
@@ -31,9 +32,13 @@ Photos you take in the cat studio or Photo Mode stay in the app's private storag
 
 Postcards, if you turn them on, are scheduled on your device and shown as local notifications. No notification server is involved and the notes never leave your phone. If gameplay statistics are on, they record when postcards are offered or turned on or off, whether notifications are allowed, and when a postcard arrives or is opened, never its text.
 
-On Android, the app uses internet access, network-state access and Google Play Billing for statistics, purchases, the optional ads, cloud saves and the weather outside the window; the advertising ID permission and Android's ad-services permissions (advertising ID, attribution and topics) declared by the Google Mobile Ads SDK; the notification permission if you turn postcards on, and permission to start after your phone restarts so postcards stay on schedule; vibration for haptic feedback; background-work permissions used by the postcard scheduler and Google's libraries; and the install-referrer service that Google Analytics for Firebase reads to learn which store listing or link led to the install. Android also lists storage permissions, which Android 9 and earlier need to save a photo to your gallery; Pocket Cat does not read your other files. The app does not request access to your location, contacts, camera or microphone.
+On Android, the app uses internet access, network-state access and Google Play Billing for statistics, purchases, the optional ads, cloud saves, the shop's prices and the weather outside the window; the advertising ID permission and Android's ad-services permissions (advertising ID, attribution and topics) declared by the Google Mobile Ads SDK; the notification permission if you turn postcards on, and permission to start after your phone restarts so postcards stay on schedule; vibration for haptic feedback; background-work permissions used by the postcard scheduler and Google's libraries; and the install-referrer service that Google Analytics for Firebase reads to learn which store listing or link led to the install. Android also lists storage permissions, which Android 9 and earlier need to save a photo to your gallery; Pocket Cat does not read your other files. The app does not request access to your location, contacts, camera or microphone.
 
 On iPhone, saving a picture adds it to your Photos library with add-only access, so Pocket Cat cannot see or read anything else in your library. If you turn postcards on, iOS asks whether Pocket Cat may send notifications. Pocket Cat does not request access to your location, contacts, camera or microphone, and it never asks to track you, so iOS does not give the app or its ads SDK your device's advertising identifier. If you tap **Check for updates**, the app asks Apple's public App Store lookup service whether a newer version exists, sending the app's bundle ID and your App Store country.
+
+## Shop prices from the web
+
+To keep the shop's prices, sales and order up to date without an app update, Pocket Cat downloads a small file from its own website on Firebase Hosting (pocket-cat-a4aac.web.app or pocket-cat-a4aac.firebaseapp.com) when you open the game, return to it or open the shop: at most about once an hour, with a few quicker retries when the connection fails. The request carries no account, player or device identifier, no cookies and no information about your game. Like any web request, it reveals your IP address, and the basic details your phone adds to every request (such as the app or system version), to Google, which hosts the file. Pocket Cat does not log these requests. The file is signed, contains no code and is kept on your device so the shop works offline. It is not part of your game save or cloud save.
 
 ## Gameplay statistics and crash reports
 
@@ -181,6 +186,7 @@ It also queues your purchase records at RevenueCat for deletion, and we complete
 - **Store payment records:** Google Play and App Store records follow Google's and Apple's own retention policies.
 - **Ad data:** data held by Google or Meta is governed by their own retention and controls.
 - **Weather requests:** MET Norway keeps IP addresses in its logs for up to 90 days, according to its privacy statement. The forecast on your phone stays until you turn Real weather off or delete the app's data or the app.
+- **Shop file requests:** Pocket Cat does not log them. The file kept on your phone stays until a newer one replaces it or you delete the app's data or the app.
 - **Support emails:** used to verify and handle your request, and kept for one year after it is handled.
 
 Deleting Pocket Cat data does not delete your Google or Apple account, cancel a payment or issue a refund. Do not send passwords, payment-card details or purchase tokens.

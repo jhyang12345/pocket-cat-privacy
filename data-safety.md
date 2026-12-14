@@ -17,6 +17,7 @@
   - the IP address.
 
   It keeps the IP address and the coordinates in its logs for up to 90 days. No identifiers, account or game data are sent, and the app requests no location permission. Players can turn it off in Settings → Real weather (on by default), which also deletes the kept forecast. The form needs no new data type: **Approximate location** is already declared Required and Shared. If the time zone's city counts as approximate location, add **App functionality** to its purposes with that release. Decide before submitting it.
+- **Shop prices from the web (added to the policy 2026-12-14; first read by internal builds from 0.5.170 (186), and in production from 0.5.175 (191)).** When the game opens, returns or opens the shop, at most about once an hour, it downloads a small signed file from Pocket Cat's own Firebase Hosting site (`pocket-cat-a4aac.web.app`, `pocket-cat-a4aac.firebaseapp.com`). The request has no query string, cookies or headers that name the player, the account or the install; Google sees the IP address and the request's ordinary headers. Pocket Cat does not log these requests and keeps no data from them. The form needs no new data type.
 
 ## Overall form answers
 
